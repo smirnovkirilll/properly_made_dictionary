@@ -10,6 +10,8 @@ const gridOptionsTE = {
   rowBuffer: 20,
   suppressColumnVirtualisation: false,
   pagination: true,
+  paginationPageSize: 1000,
+  paginationPageSizeSelector: false,
   rowClassRules: {
     "row-background-grey": "data.background_color == 'GREY'",
     "row-background-pink": "data.background_color == 'PINK'",
